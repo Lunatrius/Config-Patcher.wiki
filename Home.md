@@ -1,0 +1,18 @@
+Welcome to the Config Patcher wiki!
+
+## What is it?
+Schematica is a modification (mod) for Minecraft. It allows you to override default (modpack) configs with your custom/favorite settings.
+
+### Example
+config-override/my-settings/AppliedEnergistics2/AppliedEnergistics2.cfg
+```
+# Configuration file
+
+client {
+    # Original: AE
+    S:PowerUnit=RF
+
+    # Original: AUTOSEARCH
+    S:SEARCH_MODE=NEI_MANUAL_SEARCH
+}
+```
