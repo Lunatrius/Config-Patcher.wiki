@@ -5,7 +5,7 @@ Schematica is a modification (mod) for Minecraft. It allows you to override defa
 
 ### Example
 config-override/my-settings/AppliedEnergistics2/AppliedEnergistics2.cfg
-```
+```ini
 # Configuration file
 
 client {
