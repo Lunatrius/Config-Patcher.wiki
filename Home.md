@@ -1,7 +1,7 @@
 Welcome to the Config Patcher wiki!
 
 ## What is it?
-Schematica is a modification (mod) for Minecraft. It allows you to override default (modpack) configs with your custom/favorite settings.
+Config Patcher is a modification (mod) for Minecraft. It allows you to override default (modpack) configs with your custom/favorite settings.
 
 ### Example
 config-override/my-settings/AppliedEnergistics2/AppliedEnergistics2.cfg
